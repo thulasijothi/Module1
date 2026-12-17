@@ -15,6 +15,7 @@ Write a python program to read two numbers and convert and print them into a com
 8.End the program.
 
 ## 💻 Program
+```python
 a=int(input())
 b=int(input())
 real=a
@@ -22,6 +23,7 @@ imaginary=b
 c=complex(real,imaginary)
 print(c)
 print(c.imag)
+```
 
 ## Output
 
