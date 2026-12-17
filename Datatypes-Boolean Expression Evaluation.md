@@ -13,10 +13,12 @@ To write a Correct the python program to compare the characters 'a' and 'b' and 
 6.End the program.
 
 ## 💻 Program
+```py
 str_1=input()
 str_2=input()
 print(str_1 < str_2)
 print(str_1 > str_2)
+```
 
 ## Output
 ![image](https://github.com/user-attachments/assets/029f2d14-4c72-4706-a674-3e2718327a98)
